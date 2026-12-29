@@ -1,0 +1,40 @@
+WEB SECURITY BASICS
+===================
+
+Rule number one: never trust data that comes from the user.
+
+1. SQL injection
+----------------
+Bad:  "SELECT * FROM users WHERE name = '" + name + "'"
+Good: a parameterized query
+      cursor.execute("SELECT * FROM users WHERE name = ?", (name,))
+The database then treats the input as data, never as SQL.
+
+2. XSS (cross-site scripting)
+-----------------------------
+User text is shown as HTML, so a script inside it runs for other visitors.
+Fix: escape the output. Use textContent, not innerHTML.
+React escapes by default, except with dangerouslySetInnerHTML.
+
+3. CSRF
+-------
+Another site makes the browser of a logged-in user send a request.
+Fix: CSRF token, and cookies with SameSite=Lax or Strict.
+
+4. Passwords and sessions
+-------------------------
+Never store the password. Store a slow salted hash: Argon2 or bcrypt.
+MD5 and SHA-256 alone are too fast, so they are easy to brute force.
+Session cookie: HttpOnly, Secure, SameSite.
+
+5. 401 or 403?
+--------------
+Authentication = who are you?          fails with 401
+Authorization  = are you allowed?      fails with 403
+Check authorization on the server for every request, not only in the menu.
+
+SELF-TEST
+---------
+1. Why does a parameterized query stop SQL injection?
+2. Hashing or encryption for passwords? Why?
+3. User 5 opens /orders/9, which is not theirs. What must the server do?
