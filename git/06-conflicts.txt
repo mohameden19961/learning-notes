@@ -1,0 +1,18 @@
+GIT: CONFLICTS
+==============
+
+ 1. A conflict appears when two branches change the same lines.
+ 2. It is normal, not an error.
+ 3. git status lists the files in conflict.
+ 4. Between <<<<<<< and ======= is the current version.
+ 5. Between ======= and >>>>>>> is the incoming version.
+ 6. Understand both changes before choosing.
+ 7. Sometimes the right answer is a mix of both.
+ 8. Remove the markers and run the tests.
+ 9. Then git add and finish the merge.
+10. Pull often and talk to the team to have fewer conflicts.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

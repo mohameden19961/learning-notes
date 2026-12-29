@@ -1,0 +1,18 @@
+GIT: COMMITS
+============
+
+ 1. A commit should contain one idea.
+ 2. Write the message in the imperative: "Add login page".
+ 3. Keep the first line short, about 50 characters.
+ 4. Explain why in the body, after an empty line.
+ 5. git add -p chooses parts of a file.
+ 6. git diff shows what is not staged.
+ 7. git diff --staged shows what will be committed.
+ 8. git commit --amend replaces the last commit.
+ 9. Do not amend a commit that others already have.
+10. Small commits are easier to review and to cancel.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

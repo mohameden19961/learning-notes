@@ -1,0 +1,18 @@
+GIT: UNDO
+=========
+
+ 1. git restore file cancels unstaged changes, without recovery.
+ 2. git restore --staged file only unstages.
+ 3. git revert is the safe choice on a shared branch.
+ 4. git reset --soft keeps the changes staged.
+ 5. git reset without option keeps them unstaged.
+ 6. git reset --hard deletes them.
+ 7. git reflog lists where HEAD has been.
+ 8. A lost commit can often be recovered with reflog.
+ 9. git stash puts the changes aside; git stash pop brings them back.
+10. git clean -n shows what would be deleted: use it before -f.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

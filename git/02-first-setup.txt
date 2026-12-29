@@ -1,0 +1,18 @@
+GIT: FIRST SETUP
+================
+
+ 1. git config --global user.name "Your Name"
+ 2. git config --global user.email "you@mail.com"
+ 3. GitHub counts a commit if its email is linked to your account.
+ 4. git config --global init.defaultBranch main
+ 5. git init creates a repository in the current folder.
+ 6. git clone URL copies an existing repository.
+ 7. git remote -v shows the remotes.
+ 8. git remote add origin URL links a local repository.
+ 9. An SSH key avoids typing a token.
+10. Never share the private key: only the .pub file.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

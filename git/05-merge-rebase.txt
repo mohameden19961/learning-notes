@@ -1,0 +1,18 @@
+GIT: MERGE REBASE
+=================
+
+ 1. merge joins two histories.
+ 2. Fast-forward: Git only moves the branch, without a merge commit.
+ 3. rebase replays your commits on top of another branch.
+ 4. rebase gives a linear history but changes the hashes.
+ 5. Never rebase a branch that others use.
+ 6. git merge --abort cancels a merge in progress.
+ 7. git rebase --abort cancels a rebase in progress.
+ 8. Squash turns several commits into one.
+ 9. cherry-pick copies one commit to the current branch.
+10. Merge keeps the real history; rebase makes it cleaner.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+GIT: GITHUB WORKFLOW
+====================
+
+ 1. Create a branch, commit, push, open a pull request.
+ 2. A pull request explains what changed and why.
+ 3. Keep it small: it will be reviewed faster.
+ 4. "Closes #12" closes the issue when merged.
+ 5. A fork is your copy of the project of someone else.
+ 6. Read CONTRIBUTING.md before contributing.
+ 7. Comment the code, never the person.
+ 8. Issues describe a bug or an idea.
+ 9. A good bug report gives the steps, the result and the expected result.
+10. Every project needs a README: what, why, how to run.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

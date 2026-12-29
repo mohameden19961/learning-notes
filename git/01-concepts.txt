@@ -1,0 +1,18 @@
+GIT: CONCEPTS
+=============
+
+ 1. Git keeps snapshots of the project, not only differences.
+ 2. Each commit has a unique identifier (hash).
+ 3. A commit knows its parent, which creates the history.
+ 4. A branch is only a name that points to a commit.
+ 5. HEAD shows where you are now.
+ 6. The staging area prepares the next commit.
+ 7. A remote is a copy of the repository somewhere else.
+ 8. origin is only the default name of the remote.
+ 9. Git is distributed: every clone has the history.
+10. Git works offline, except to talk to a remote.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

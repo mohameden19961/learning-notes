@@ -1,0 +1,18 @@
+GIT: HISTORY CI
+===============
+
+ 1. git log --oneline --graph shows a short history.
+ 2. git log -p file shows the changes of a file.
+ 3. git blame file shows who changed each line.
+ 4. git show hash shows one commit.
+ 5. git bisect finds the commit that introduced a bug.
+ 6. A tag marks a version: git tag v1.0.0
+ 7. Tags must be pushed: git push --tags
+ 8. Semantic versioning: major.minor.patch.
+ 9. CI runs the tests at each push.
+10. GitHub Actions files live in .github/workflows.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+GIT: BRANCHES
+=============
+
+ 1. git switch -c name creates a branch and moves to it.
+ 2. git switch main goes back to main.
+ 3. git branch lists the local branches.
+ 4. git branch -d name deletes a merged branch.
+ 5. -D forces the deletion: check first.
+ 6. Use clear names: feature/login, fix/date-bug.
+ 7. Keep branches short-lived.
+ 8. Update your branch from main often.
+ 9. Protect main: no direct push in a team.
+10. A deleted branch can often be found again with git reflog.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
