@@ -1,0 +1,39 @@
+SOA, REST AND SOAP
+==================
+
+SOA = build a system from services that talk through clear contracts.
+Good service: loosely coupled, reusable, stateless when possible.
+
+1. SOAP
+-------
+A protocol. Messages in XML. The contract is a WSDL file.
+Still found in banks and administrations.
+
+2. REST
+-------
+An architecture style based on HTTP. Usually JSON.
+GET    /students        list
+POST   /students        create            201
+GET    /students/5      read one          200 or 404
+PUT    /students/5      replace
+PATCH  /students/5      change a part
+DELETE /students/5      delete            204
+
+Use nouns in the URL, not verbs: /students, not /getStudents.
+
+3. Idempotent
+-------------
+Sending the request twice leaves the server in the same state as once.
+GET, PUT, DELETE: yes. POST: no. PATCH: not guaranteed.
+This matters when the network fails and the client tries again.
+
+4. SOA or microservices?
+------------------------
+SOA:           services shared by the company, often through a central bus.
+Microservices: small services, each with its own database and deployment.
+
+SELF-TEST
+---------
+1. Difference between PUT and PATCH?
+2. A payment POST times out. Why is a retry dangerous?
+3. What is a WSDL?
