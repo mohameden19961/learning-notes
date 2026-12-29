@@ -1,0 +1,18 @@
+SECURITY: AUTHORIZATION
+=======================
+
+ 1. Check the rights on the server for each request.
+ 2. Hiding a button does not protect an action.
+ 3. RBAC gives rights through roles.
+ 4. IDOR: changing an id in the URL shows the data of someone else.
+ 5. Fix: check that the object belongs to the user.
+ 6. Unpredictable ids help but do not replace the check.
+ 7. Do not trust a role sent by the client.
+ 8. Test with two accounts: can A read the data of B?
+ 9. Remove access when a person leaves.
+10. Record sensitive actions in the logs.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

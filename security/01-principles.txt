@@ -1,0 +1,18 @@
+SECURITY: PRINCIPLES
+====================
+
+ 1. Confidentiality: only the right people can read.
+ 2. Integrity: the data is not changed without permission.
+ 3. Availability: the service works when needed.
+ 4. Least privilege: give only the necessary rights.
+ 5. Defense in depth: several layers of protection.
+ 6. Deny by default, then allow what is needed.
+ 7. Risk depends on likelihood and impact.
+ 8. A vulnerability is a weakness; a threat can use it.
+ 9. Security by secrecy alone is not enough.
+10. Think about security from the design, not at the end.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

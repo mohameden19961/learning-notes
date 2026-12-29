@@ -1,0 +1,18 @@
+SECURITY: XSS CSRF
+==================
+
+ 1. Stored XSS: the script is saved on the server.
+ 2. Reflected XSS: the script comes from the request.
+ 3. DOM XSS: the page code inserts unsafe data.
+ 4. Escape the output according to its place: HTML, attribute, URL.
+ 5. A Content Security Policy reduces the effect of XSS.
+ 6. HttpOnly prevents JavaScript from reading a cookie.
+ 7. CSRF uses cookies that the browser sends automatically.
+ 8. SameSite cookies and tokens protect against CSRF.
+ 9. A GET request must never change data.
+10. CORS is not a protection against CSRF.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

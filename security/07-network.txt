@@ -1,0 +1,18 @@
+SECURITY: NETWORK
+=================
+
+ 1. An IP address identifies a machine; a port identifies a service.
+ 2. TCP checks delivery; UDP is lighter, without guarantee.
+ 3. TCP opens with SYN, SYN-ACK, ACK.
+ 4. DNS translates a name into an address.
+ 5. 22 SSH, 53 DNS, 80 HTTP, 443 HTTPS, 3389 RDP.
+ 6. A firewall filters the traffic.
+ 7. An IDS detects; an IPS can block.
+ 8. A VPN encrypts the traffic up to the VPN server.
+ 9. Segmentation limits the movement of an attacker.
+10. Close the services that are not used.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

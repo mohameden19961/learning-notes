@@ -1,0 +1,18 @@
+SECURITY: CRYPTOGRAPHY
+======================
+
+ 1. Hash = one way. Encryption = reversible with a key.
+ 2. Encoding such as Base64 is not a protection.
+ 3. Symmetric: one shared key, fast, for example AES.
+ 4. Asymmetric: a public key and a private key, for example RSA.
+ 5. TLS uses asymmetric to agree on a key, then symmetric.
+ 6. A signature proves the origin and the integrity.
+ 7. Passwords: Argon2, bcrypt or scrypt, with a salt.
+ 8. A salt makes identical passwords give different hashes.
+ 9. MD5 and SHA-1 are broken for signatures.
+10. Never invent your own cryptography.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

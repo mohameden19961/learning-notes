@@ -1,0 +1,18 @@
+SECURITY: SOC LOGS
+==================
+
+ 1. A SOC monitors, detects and responds.
+ 2. A SIEM collects and correlates the logs.
+ 3. Synchronize the clocks (NTP), or the timeline is wrong.
+ 4. Many failed logins and then a success is suspicious.
+ 5. False positive: an alert without a real attack.
+ 6. False negative: a real attack without an alert.
+ 7. Triage: is it real, how serious, what is affected?
+ 8. IOC = a trace such as an IP, a domain or a file hash.
+ 9. MITRE ATT&CK describes the techniques of attackers.
+10. Never write passwords or tokens in the logs.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+SECURITY: INJECTION
+===================
+
+ 1. Injection happens when data is executed as code.
+ 2. SQL injection: use parameterized queries.
+ 3. Command injection: avoid the shell, pass a list of arguments.
+ 4. An ORM helps, but raw queries inside it can be vulnerable.
+ 5. Validate the type, length and format of inputs.
+ 6. Prefer a list of allowed values to a list of forbidden ones.
+ 7. Path traversal: ../ can leave the allowed folder.
+ 8. NoSQL databases can also suffer injections.
+ 9. Do not show database errors to the user.
+10. A limited database account reduces the damage.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

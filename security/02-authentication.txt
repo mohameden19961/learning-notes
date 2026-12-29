@@ -1,0 +1,18 @@
+SECURITY: AUTHENTICATION
+========================
+
+ 1. Authentication can use what you know, have or are.
+ 2. MFA combines two different types of factor.
+ 3. An authenticator app is stronger than SMS.
+ 4. Passkeys resist phishing.
+ 5. Length matters more than strange characters.
+ 6. Use a password manager and one password per site.
+ 7. Limit the number of login attempts.
+ 8. Say "wrong email or password", not which one is wrong.
+ 9. A reset link must expire and work only once.
+10. Create a new session identifier after login.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

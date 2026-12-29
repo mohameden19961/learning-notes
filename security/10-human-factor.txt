@@ -1,0 +1,18 @@
+SECURITY: HUMAN FACTOR
+======================
+
+ 1. Phishing creates urgency, fear or curiosity.
+ 2. Check the real domain, not the name displayed.
+ 3. Do not open an unexpected attachment.
+ 4. Confirm a payment request through another channel.
+ 5. Lock the screen when you leave.
+ 6. Install updates: many attacks use known flaws.
+ 7. Rule 3-2-1: 3 copies, 2 types of media, 1 elsewhere.
+ 8. Report a mistake quickly: it reduces the damage.
+ 9. Test only systems for which you have written permission.
+10. Practice in a lab made for learning.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+SECURITY: INCIDENT RESPONSE
+===========================
+
+ 1. Prepare before the incident: contacts, tools, plan.
+ 2. Steps: prepare, identify, contain, eradicate, recover, learn.
+ 3. Isolate the machine from the network.
+ 4. Turning it off can destroy evidence in memory.
+ 5. Keep the evidence and note each action with the time.
+ 6. Change the passwords that may be compromised.
+ 7. Restore from a clean backup.
+ 8. Check that the attacker has no other access.
+ 9. Tell the right people, according to the law and the rules.
+10. Finish with a review without blame.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
