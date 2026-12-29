@@ -1,0 +1,18 @@
+PYTHON: FILES JSON
+==================
+
+ 1. with open("a.txt", encoding="utf-8") as f: closes the file for you.
+ 2. Mode "r" reads, "w" erases then writes, "a" adds at the end.
+ 3. Loop over f to read line by line without loading everything.
+ 4. A line read from a file keeps its \n: use strip().
+ 5. pathlib.Path is the modern way to handle paths.
+ 6. Path("data") / "notes.txt" builds a path for any system.
+ 7. json.load(f) reads a file; json.loads(s) reads a string.
+ 8. json.dump(obj, f, ensure_ascii=False) keeps Arabic text readable.
+ 9. Use the csv module instead of split(",").
+10. Images are binary: open them with "rb" or "wb".
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

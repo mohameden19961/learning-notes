@@ -1,0 +1,18 @@
+PYTHON: MODULES VENV
+====================
+
+ 1. A module is a .py file; a package is a folder of modules.
+ 2. import math, then math.sqrt(9).
+ 3. Avoid from module import *: you no longer know where names come from.
+ 4. if __name__ == "__main__": runs only when the file is launched directly.
+ 5. Do not call your file random.py or json.py: it hides the real module.
+ 6. python -m venv .venv creates an isolated environment.
+ 7. On Windows, activate it with .venv\Scripts\activate
+ 8. On Linux, activate it with source .venv/bin/activate
+ 9. pip freeze > requirements.txt saves the versions.
+10. Put .venv in .gitignore.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

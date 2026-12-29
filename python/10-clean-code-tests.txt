@@ -1,0 +1,18 @@
+PYTHON: CLEAN CODE TESTS
+========================
+
+ 1. Write code for the person who will read it.
+ 2. Type hints help the editor but are not checked at run time.
+ 3. A docstring explains what a function does.
+ 4. A comment should say why, not repeat the code.
+ 5. Do not repeat yourself: extract a function.
+ 6. A test checks one behaviour.
+ 7. pytest finds files named test_*.py and functions named test_*.
+ 8. A test has three parts: prepare, act, check.
+ 9. Test the limits: empty, zero, negative, very large.
+10. Use logging instead of print in a real application.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

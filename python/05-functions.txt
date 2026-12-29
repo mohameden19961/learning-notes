@@ -1,0 +1,18 @@
+PYTHON: FUNCTIONS
+=================
+
+ 1. A function without return gives back None.
+ 2. Arguments can be passed by position or by name.
+ 3. Default values are created once, when the function is defined.
+ 4. Never use def f(items=[]); use None and create the list inside.
+ 5. *args collects positional arguments in a tuple.
+ 6. **kwargs collects named arguments in a dictionary.
+ 7. A variable created in a function is local.
+ 8. lambda x: x * 2 is a small function without a name.
+ 9. A function is an object: you can pass it to another function.
+10. A good function does one thing and has a clear name.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

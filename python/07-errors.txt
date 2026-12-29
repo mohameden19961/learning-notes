@@ -1,0 +1,18 @@
+PYTHON: ERRORS
+==============
+
+ 1. An exception stops the program if nobody catches it.
+ 2. Put only the risky lines inside try.
+ 3. Catch a precise error: except ValueError, not a bare except.
+ 4. else runs when there was no error.
+ 5. finally always runs: it is used to clean.
+ 6. raise ValueError("message") signals a problem.
+ 7. int("abc") raises ValueError; "a" + 1 raises TypeError.
+ 8. Read a traceback from the bottom: the last line names the error.
+ 9. Create your own error with class MyError(Exception): pass
+10. Hiding an error with "pass" makes the bug harder to find.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

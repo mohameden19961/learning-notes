@@ -1,0 +1,18 @@
+PYTHON: BASICS
+==============
+
+ 1. Python is dynamically typed: a name can point to any type of object.
+ 2. Indentation defines the blocks; use 4 spaces.
+ 3. / always gives a float; // rounds down; % gives the remainder.
+ 4. Use == to compare values and "is" to compare identity.
+ 5. Test for None with "x is None".
+ 6. Empty containers, 0, "" and None are false in an if.
+ 7. input() always returns a string: convert it with int() or float().
+ 8. f"{name} has {n} points" is the clearest way to build text.
+ 9. 0.1 + 0.2 is not exactly 0.3: use round() or math.isclose().
+10. Names use snake_case, classes use PascalCase, constants use UPPER_CASE.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

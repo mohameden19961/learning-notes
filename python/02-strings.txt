@@ -1,0 +1,18 @@
+PYTHON: STRINGS
+===============
+
+ 1. Strings are immutable: every change creates a new string.
+ 2. s[0] is the first character and s[-1] is the last.
+ 3. s[1:4] takes the characters 1, 2 and 3; the end is excluded.
+ 4. s[::-1] reverses a string.
+ 5. strip() removes spaces at both ends.
+ 6. split() cuts a string into a list; "sep".join(list) does the opposite.
+ 7. replace(old, new) returns a new string.
+ 8. "py" in "python" is True.
+ 9. f"{price:.2f}" shows two decimals.
+10. To build a long text in a loop, fill a list and join it at the end.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

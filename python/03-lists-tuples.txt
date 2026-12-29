@@ -1,0 +1,18 @@
+PYTHON: LISTS TUPLES
+====================
+
+ 1. A list is mutable; a tuple is not.
+ 2. append(x) adds one item; extend(items) adds several.
+ 3. pop() removes and returns the last item.
+ 4. sort() changes the list and returns None; sorted() returns a new list.
+ 5. b = a does not copy a list; use a.copy().
+ 6. copy() is shallow: nested lists are still shared.
+ 7. Use copy.deepcopy() to copy nested data.
+ 8. (5) is a number; (5,) is a tuple.
+ 9. a, b = b, a swaps two variables.
+10. Do not remove items from a list while looping over it.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

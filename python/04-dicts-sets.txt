@@ -1,0 +1,18 @@
+PYTHON: DICTS SETS
+==================
+
+ 1. A dictionary links a key to a value.
+ 2. Keys must be hashable: a string or a tuple of strings, not a list.
+ 3. d["x"] raises KeyError if the key is missing; d.get("x") returns None.
+ 4. d.get(key, 0) lets you choose the default value.
+ 5. for key, value in d.items() loops over both.
+ 6. Dictionaries keep the insertion order.
+ 7. A set has no duplicates: set([1, 1, 2]) is {1, 2}.
+ 8. {} is an empty dictionary; set() is an empty set.
+ 9. a & b = common items; a | b = all items; a - b = difference.
+10. Searching in a set or a dictionary is much faster than in a long list.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

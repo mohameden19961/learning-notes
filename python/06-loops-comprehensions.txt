@@ -1,0 +1,18 @@
+PYTHON: LOOPS COMPREHENSIONS
+============================
+
+ 1. range(5) gives 0 to 4.
+ 2. enumerate(items) gives the index and the value.
+ 3. zip(a, b) walks two lists together and stops at the shortest.
+ 4. break leaves the loop; continue goes to the next turn.
+ 5. The else of a loop runs only if there was no break.
+ 6. [x * 2 for x in nums] builds a new list.
+ 7. [x for x in nums if x > 0] keeps only some items.
+ 8. {k: v for k, v in pairs} builds a dictionary.
+ 9. any() is true if one item is true; all() needs all of them.
+10. If a comprehension is hard to read, write a normal loop.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
