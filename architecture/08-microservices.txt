@@ -1,0 +1,18 @@
+ARCHITECTURE: MICROSERVICES
+===========================
+
+ 1. Each service is deployed alone.
+ 2. Each service owns its data.
+ 3. The network adds delay and failures.
+ 4. Always set a timeout.
+ 5. Retry with a growing delay, only if it is safe.
+ 6. A circuit breaker stops calling a broken service.
+ 7. An API gateway is the entry point.
+ 8. A saga replaces a transaction between several services.
+ 9. Follow a request with a correlation id.
+10. Start with a well-organized monolith.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+ARCHITECTURE: CONTAINERS DEPLOYMENT
+===================================
+
+ 1. A virtual machine has its own system; a container shares the kernel.
+ 2. An image is the model; a container is its execution.
+ 3. A Dockerfile describes how to build the image.
+ 4. Copy the dependency file before the code to use the cache.
+ 5. Data must be in a volume, or it disappears with the container.
+ 6. Docker Compose starts several containers together.
+ 7. Do not put secrets in an image.
+ 8. Configuration comes from the environment.
+ 9. CI tests; CD delivers.
+10. Keep a quick way to return to the previous version.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

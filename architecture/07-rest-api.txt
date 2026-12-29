@@ -1,0 +1,18 @@
+ARCHITECTURE: REST API
+======================
+
+ 1. A resource has a URL; the method gives the action.
+ 2. Use plural nouns: /students/5/grades
+ 3. Filter with parameters: /students?level=L3
+ 4. Paginate long lists.
+ 5. Return the right status code, not always 200.
+ 6. Give errors one common format.
+ 7. Version the API: /v1/students
+ 8. Document with OpenAPI.
+ 9. Limit the number of requests per client.
+10. GraphQL lets the client choose the fields.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

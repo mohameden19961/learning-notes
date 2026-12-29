@@ -1,0 +1,18 @@
+ARCHITECTURE: LAYERS
+====================
+
+ 1. Presentation: talks to the user.
+ 2. Business: contains the rules.
+ 3. Data: reads and writes.
+ 4. Each layer talks to the one below.
+ 5. The controller receives the request and calls a service.
+ 6. The service contains the business logic.
+ 7. The repository talks to the database.
+ 8. A DTO chooses what goes out of the API.
+ 9. Do not send the database entity directly.
+10. Do not put business rules in the controller.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

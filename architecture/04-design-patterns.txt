@@ -1,0 +1,18 @@
+ARCHITECTURE: DESIGN PATTERNS
+=============================
+
+ 1. A pattern is a known answer to a frequent problem.
+ 2. Factory: creates objects without exposing the details.
+ 3. Singleton: one instance; it can make tests difficult.
+ 4. Builder: builds a complex object step by step.
+ 5. Adapter: makes two incompatible interfaces work together.
+ 6. Decorator: adds behaviour around an object.
+ 7. Facade: a simple door to a complex system.
+ 8. Strategy: changes the algorithm at run time.
+ 9. Observer: informs the subscribers of a change.
+10. Start from the problem, never from the pattern.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

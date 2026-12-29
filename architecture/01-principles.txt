@@ -1,0 +1,18 @@
+ARCHITECTURE: PRINCIPLES
+========================
+
+ 1. Architecture = the important decisions that are hard to change.
+ 2. Separate the responsibilities.
+ 3. High cohesion: what goes together stays together.
+ 4. Low coupling: one part changes without breaking the others.
+ 5. Depend on a contract, not on the details.
+ 6. Choose the simplest solution that works.
+ 7. Every choice has a price: write down why.
+ 8. Do not plan for a million users on the first day.
+ 9. Draw the system: people, applications, data.
+10. A good architecture is easy to test.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

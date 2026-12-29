@@ -1,0 +1,18 @@
+ARCHITECTURE: SOA
+=================
+
+ 1. A service offers a business function through a contract.
+ 2. The consumer does not know the implementation.
+ 3. Provider, consumer and registry are the three classic roles.
+ 4. An ESB transports, transforms and routes messages.
+ 5. The ESB can become a single point of failure.
+ 6. Orchestration: one conductor controls the steps.
+ 7. Choreography: each service reacts to events.
+ 8. A stateless service is easier to multiply.
+ 9. A service that is too small creates too many calls.
+10. SOA helps old systems to work together.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

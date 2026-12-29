@@ -1,0 +1,18 @@
+ARCHITECTURE: SOLID
+===================
+
+ 1. S: a class has one reason to change.
+ 2. O: add behaviour without modifying the existing code.
+ 3. L: a child class can replace its parent.
+ 4. I: several small interfaces are better than a large one.
+ 5. D: depend on abstractions.
+ 6. Dependency injection gives an object what it needs.
+ 7. It makes tests easier: you can give a fake object.
+ 8. Composition is often more flexible than inheritance.
+ 9. SOLID is a guide, not a law.
+10. Too many abstractions also make the code hard.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

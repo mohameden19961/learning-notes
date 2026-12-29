@@ -1,0 +1,18 @@
+ARCHITECTURE: SOAP
+==================
+
+ 1. SOAP messages are written in XML.
+ 2. Envelope contains an optional Header and a Body.
+ 3. Fault describes an error.
+ 4. WSDL describes operations, messages and address.
+ 5. XSD describes the types of data.
+ 6. UDDI was a directory of services, little used today.
+ 7. WS-Security signs and encrypts the messages.
+ 8. SOAP can use other transports than HTTP.
+ 9. A client can be generated from the WSDL.
+10. The strict contract is its strength and its weight.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

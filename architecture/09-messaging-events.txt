@@ -1,0 +1,18 @@
+ARCHITECTURE: MESSAGING EVENTS
+==============================
+
+ 1. A queue separates the sender from the receiver.
+ 2. The sender does not wait for the end of the work.
+ 3. Queue: one message is handled by one consumer.
+ 4. Publish/subscribe: each subscriber receives a copy.
+ 5. Good uses: emails, reports, image processing.
+ 6. A message can arrive twice: check its id.
+ 7. A dead letter queue keeps the messages that fail.
+ 8. The data becomes consistent after a delay.
+ 9. An event describes a past fact: OrderPaid.
+10. Do not add a queue if a simple call is enough.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
