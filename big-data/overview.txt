@@ -1,0 +1,44 @@
+BIG DATA OVERVIEW
+=================
+
+3V: Volume (size), Velocity (speed), Variety (formats).
+Main idea: when one machine is not enough, share the data and the work.
+
+1. Hadoop
+---------
+HDFS      = files cut into blocks (128 MB by default), each copied 3 times.
+NameNode  = knows where the blocks are. DataNode = stores them.
+YARN      = shares CPU and memory between the jobs.
+MapReduce = the model used to compute.
+
+2. MapReduce with word count
+----------------------------
+Input:   "a b a"
+Map:     (a,1) (b,1) (a,1)
+Shuffle: a -> [1,1]   b -> [1]
+Reduce:  (a,2) (b,1)
+
+3. Spark
+--------
+Keeps data in memory between steps, so it is faster than MapReduce for
+repeated computations.
+Transformations (map, filter) are lazy: nothing runs.
+Actions (count, collect) start the work.
+
+4. Kafka
+--------
+A log of messages between applications.
+Producer -> topic (cut into partitions) -> consumer
+Order is guaranteed inside one partition, not in the whole topic.
+
+5. CAP theorem
+--------------
+When the network is cut, a distributed database must choose:
+consistency (correct answer or an error) or availability (always answers,
+maybe with old data).
+
+SELF-TEST
+---------
+1. Why does HDFS keep 3 copies?
+2. Transformation or action: filter? count?
+3. How do you keep the messages of one user in order in Kafka?
