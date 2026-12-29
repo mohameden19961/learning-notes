@@ -1,0 +1,41 @@
+GIT DAILY COMMANDS
+==================
+
+Git    = the tool on your computer that keeps the history.
+GitHub = a website that hosts Git repositories. Gitea is one you host yourself.
+
+Working folder --git add--> staging --git commit--> history --git push--> remote
+
+1. Normal day
+-------------
+git pull                          get the latest work
+git switch -c feature/login       create a branch and go to it
+git status                        see what changed
+git add file.txt
+git commit -m "Add login form"
+git push -u origin feature/login  then open a pull request
+
+2. Undo
+-------
+git restore file.txt              drop changes not staged (they are lost)
+git restore --staged file.txt     unstage, keep the changes
+git commit --amend                fix the last commit, before pushing
+git revert <commit>               new commit that cancels an old one (safe)
+git reset --hard <commit>         moves back and deletes changes (dangerous)
+
+3. Conflict
+-----------
+Git writes <<<<<<<, ======= and >>>>>>> in the file.
+Keep the right code, remove the three markers, git add, git commit.
+
+COMMON MISTAKES
+---------------
+- Committing .env or passwords. Removing the file later is not enough:
+  the secret stays in the history, so change the secret.
+- One huge commit called "update". One idea = one commit.
+
+SELF-TEST
+---------
+1. Difference between revert and reset?
+2. What is the staging area for?
+3. fetch or pull: which one changes your files?
