@@ -1,0 +1,109 @@
+PYTHON OOP
+==========
+
+Class     = the plan. Object (instance) = one thing built from the plan.
+Attribute = data of the object. Method = function of the object.
+
+1. Class, __init__, self
+------------------------
+class Account:
+    bank = "SupBank"              # class attribute: shared by all objects
+
+    def __init__(self, owner, balance=0):
+        self.owner = owner        # instance attribute: one per object
+        self.balance = balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("amount must be positive")
+        self.balance += amount
+
+a = Account("Abdy", 100)
+a.deposit(50)
+print(a.balance)                  # 150
+
+self is the object that calls the method.
+a.deposit(50) is the same as Account.deposit(a, 50).
+__init__ runs automatically just after the object is created.
+
+2. Inheritance and super()
+--------------------------
+class SavingsAccount(Account):
+    def __init__(self, owner, balance=0, rate=0.05):
+        super().__init__(owner, balance)   # reuse the parent code
+        self.rate = rate
+
+    def add_interest(self):
+        self.deposit(self.balance * self.rate)
+
+s = SavingsAccount("Sara", 1000)
+s.add_interest()
+print(s.balance)                  # 1050.0
+print(isinstance(s, Account))     # True
+
+Use inheritance only for "is a": a SavingsAccount IS an Account.
+For "has a", store the other object in an attribute (composition).
+
+3. Polymorphism
+---------------
+Same method name, different behaviour in each class.
+
+class Dog:
+    def speak(self): return "Woof"
+
+class Cat:
+    def speak(self): return "Meow"
+
+for animal in [Dog(), Cat()]:
+    print(animal.speak())         # Woof, then Meow
+
+4. Encapsulation and @property
+------------------------------
+_name  = "internal, please do not touch" (a convention, not a lock)
+__name = renamed by Python to _ClassName__name
+
+class Student:
+    def __init__(self, grade):
+        self.grade = grade        # goes through the setter below
+
+    @property
+    def grade(self):
+        return self._grade
+
+    @grade.setter
+    def grade(self, value):
+        if not 0 <= value <= 20:
+            raise ValueError("grade must be between 0 and 20")
+        self._grade = value
+
+5. Useful special methods
+-------------------------
+__str__   text for the user          print(obj)
+__repr__  text for the developer     repr(obj)
+__eq__    equality                   a == b
+__len__   length                     len(obj)
+
+6. Three kinds of methods
+-------------------------
+def f(self)                normal method, works on one object
+@classmethod  def f(cls)   works on the class, often a second constructor
+@staticmethod def f()      simple function stored inside the class
+
+COMMON MISTAKES
+---------------
+- Forgetting self in the method definition.
+- Forgetting super().__init__() in the child class.
+- Using a list as a class attribute: all objects share the same list.
+
+SELF-TEST (close the file, then answer)
+---------------------------------------
+1. What is self?
+2. Difference between a class attribute and an instance attribute?
+3. What happens if the child __init__ does not call super().__init__()?
+4. When should you use composition instead of inheritance?
+
+EXERCISE (without AI)
+---------------------
+Write a Library class that contains Book objects.
+Methods: add_book, borrow(title), give_back(title).
+A borrowed book cannot be borrowed again.
