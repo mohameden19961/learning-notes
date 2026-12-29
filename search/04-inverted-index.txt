@@ -1,0 +1,18 @@
+SEARCH: INVERTED INDEX
+======================
+
+ 1. It links each word to the documents that contain it.
+ 2. The list of documents of a word is a posting list.
+ 3. The index can also store the frequency.
+ 4. With the positions, it can search exact phrases.
+ 5. AND = intersection of the lists; OR = union.
+ 6. Start with the shortest list for an AND.
+ 7. Sorted lists can be merged quickly.
+ 8. Compression reduces the size and the reading time.
+ 9. Adding a document requires updating the index.
+10. Python: index.setdefault(word, set()).add(doc_id)
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

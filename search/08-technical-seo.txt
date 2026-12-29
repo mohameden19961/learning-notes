@@ -1,0 +1,18 @@
+SEARCH: TECHNICAL SEO
+=====================
+
+ 1. robots.txt controls crawling, not indexing.
+ 2. To avoid indexing, use noindex and let the page be crawled.
+ 3. A sitemap lists the useful URLs.
+ 4. canonical indicates the preferred version of a page.
+ 5. 301 or 308 for a permanent move.
+ 6. hreflang links the versions of a page in several languages.
+ 7. The mobile version is the one Google uses for indexing.
+ 8. Structured data helps to understand the page.
+ 9. Structured data must match the visible content.
+10. A page that needs JavaScript can be processed later.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

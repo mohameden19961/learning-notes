@@ -1,0 +1,18 @@
+SEARCH: RANKING
+===============
+
+ 1. The boolean model does not rank.
+ 2. TF: a frequent word in the document is important.
+ 3. IDF: a rare word in the corpus is informative.
+ 4. The vector model compares the angle between vectors.
+ 5. BM25 improves TF-IDF.
+ 6. In BM25, repeating a word helps less and less.
+ 7. BM25 also corrects the length of the documents.
+ 8. PageRank uses the links: a link is like a vote.
+ 9. A link from an important page counts more.
+10. A word in the title can have a higher weight.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

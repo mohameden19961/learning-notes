@@ -1,0 +1,18 @@
+SEARCH: LINKS REPUTATION
+========================
+
+ 1. A link from a serious site is a signal of trust.
+ 2. Quality matters more than quantity.
+ 3. Buying links to rank is against the rules of Google.
+ 4. Put the same address on GitHub, LinkedIn and your CV.
+ 5. Use the same name everywhere.
+ 6. A useful project attracts natural links.
+ 7. nofollow indicates that you do not recommend a link.
+ 8. Repeating keywords makes the page worse.
+ 9. A new site needs time.
+10. Measure over weeks, not from one day to the next.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

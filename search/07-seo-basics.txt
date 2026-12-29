@@ -1,0 +1,18 @@
+SEARCH: SEO BASICS
+==================
+
+ 1. A page must be crawled, then indexed, then ranked.
+ 2. Being indexed does not guarantee a good position.
+ 3. Write for people first.
+ 4. Give each page a unique and clear title.
+ 5. The description can influence clicks, not directly the ranking.
+ 6. Google may show another title than yours.
+ 7. Use short and readable URLs.
+ 8. Link your pages together with clear text.
+ 9. Good content answers the question of the visitor.
+10. Nobody can guarantee the first place.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

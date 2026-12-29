@@ -1,0 +1,18 @@
+SEARCH: SEARCH CONSOLE
+======================
+
+ 1. Check that you own the site to see its data.
+ 2. Impressions: how often the site was shown.
+ 3. CTR = clicks / impressions.
+ 4. The average position is an average, not a fixed place.
+ 5. The URL inspection shows the state of one page.
+ 6. "Crawled, currently not indexed": Google saw it but did not keep it.
+ 7. The number of indexing requests per day is limited.
+ 8. Asking several times does not go faster.
+ 9. The reports are a few days late.
+10. After a change of address, keep the redirects.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

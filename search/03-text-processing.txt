@@ -1,0 +1,18 @@
+SEARCH: TEXT PROCESSING
+=======================
+
+ 1. Tokenization cuts the text into words.
+ 2. Convert to lower case to group the forms.
+ 3. Stop words are very frequent words: the, of, and.
+ 4. Removing them can break a query such as "to be or not to be".
+ 5. Stemming cuts the end of words, sometimes badly.
+ 6. Lemmatization finds the dictionary form.
+ 7. Arabic needs normalization of letters such as alef.
+ 8. Accents matter in French: decide on one rule.
+ 9. Apply the same processing to documents and queries.
+10. N-grams keep groups of neighbouring words.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

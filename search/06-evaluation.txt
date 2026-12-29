@@ -1,0 +1,18 @@
+SEARCH: EVALUATION
+==================
+
+ 1. Precision: how many results are relevant.
+ 2. Recall: how many relevant documents were found.
+ 3. Improving one often lowers the other.
+ 4. F1 = 2PR / (P + R).
+ 5. Precision@10 looks at the first 10 results.
+ 6. MRR uses the position of the first good result.
+ 7. nDCG takes into account degrees of relevance.
+ 8. You need test queries with known answers.
+ 9. Compare two versions on the same queries.
+10. Read the bad results: they show what to fix.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

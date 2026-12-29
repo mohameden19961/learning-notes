@@ -1,0 +1,18 @@
+SEARCH: CONCEPTS
+================
+
+ 1. Information retrieval finds documents that answer a need.
+ 2. A query is only an imperfect expression of the need.
+ 3. A corpus is the set of documents.
+ 4. Relevance depends on the user and the context.
+ 5. Indexing is done before; searching must be fast.
+ 6. A database finds exact values; a search engine ranks.
+ 7. Informational query: "what is DNS".
+ 8. Navigational query: "github login".
+ 9. Transactional query: "buy laptop".
+10. The order of the results matters as much as the results.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

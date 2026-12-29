@@ -1,0 +1,18 @@
+SEARCH: CRAWLER
+===============
+
+ 1. A crawler follows links from page to page.
+ 2. It starts from a list of seed URLs.
+ 3. Keep a list of visited URLs to avoid loops.
+ 4. Respect robots.txt.
+ 5. Wait between requests: do not overload the server.
+ 6. Identify the crawler with a User-Agent.
+ 7. Normalize the URLs to avoid duplicates.
+ 8. Limit the depth and the domain.
+ 9. Handle errors, redirects and slow pages.
+10. Pages change: they must be visited again.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
