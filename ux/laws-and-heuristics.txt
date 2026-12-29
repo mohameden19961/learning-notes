@@ -1,0 +1,33 @@
+UX: LAWS AND HEURISTICS
+=======================
+
+1. Four laws
+------------
+Fitts:  a big, close target is faster to reach. Make main buttons large.
+Hick:   more choices means more time to decide. Show fewer options.
+Miller: short-term memory is limited. Group information in small blocks.
+Jakob:  users expect your site to work like the sites they already know.
+
+2. The 10 heuristics of Nielsen, in short
+-----------------------------------------
+ 1. Show the status of the system (loading, saved, error).
+ 2. Speak the language of the user, not of the developer.
+ 3. Give control: undo, cancel, go back.
+ 4. Be consistent and follow standards.
+ 5. Prevent errors before they happen.
+ 6. Recognition is easier than recall: show the options.
+ 7. Offer shortcuts for expert users.
+ 8. Keep the design simple.
+ 9. Write error messages that say what to do.
+10. Provide help when it is needed.
+
+3. Example: a bad and a good error message
+------------------------------------------
+Bad:  "Error 422"
+Good: "The email must contain @. Example: name@mail.com"
+
+SELF-TEST
+---------
+1. A menu has 20 links. Which law is concerned?
+2. Which heuristic does an "Undo" button follow?
+3. Find one problem of heuristic 1 in a site you use every day.
