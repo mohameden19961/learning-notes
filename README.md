@@ -12,4 +12,4 @@ My learning notes in plain text. One topic = one file. Most files end with a sel
 | Big Data | [overview](big-data/overview.txt) |
 | Search | [TF-IDF](search/tf-idf.txt) |
 | Architecture | [SOA, REST and SOAP](architecture/soa-rest-soap.txt) |
-| UX | [laws and heuristics](ux/laws-and-heuristics.txt) |
+| UX | [laws and heuristics](ux/laws-and-heuristics.txt), [100 short notes](ux/100-notes.txt) |
