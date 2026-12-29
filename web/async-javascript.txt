@@ -1,0 +1,42 @@
+ASYNC JAVASCRIPT
+================
+
+JavaScript runs your code on one thread. Slow work (network, timers) is
+done outside, and the result comes back through a queue: the event loop.
+
+1. Order of execution
+---------------------
+console.log("A");
+setTimeout(() => console.log("B"), 0);
+Promise.resolve().then(() => console.log("C"));
+console.log("D");
+// A D C B
+Normal code first, then promises (microtasks), then timers (tasks).
+
+2. async / await
+----------------
+async function getUser(id) {
+  const res = await fetch(`/api/users/${id}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+fetch does not fail on a 404 or a 500: check res.ok yourself.
+
+3. One after another, or together?
+----------------------------------
+const a = await getUser(1);       // slow: the second waits for the first
+const b = await getUser(2);
+
+const [c, d] = await Promise.all([getUser(1), getUser(2)]);   // together
+Promise.all fails if one fails. Promise.allSettled waits for all of them.
+
+COMMON MISTAKES
+---------------
+- Forgetting await: you get a Promise, not the value.
+- Using await inside forEach: forEach does not wait. Use for...of.
+
+SELF-TEST
+---------
+1. Why is C printed before B?
+2. When must you not use Promise.all?
+3. What does an async function always return?
