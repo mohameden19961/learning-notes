@@ -1,0 +1,39 @@
+MONGODB BASICS
+==============
+
+Database > collection > document. A document looks like JSON (stored as BSON).
+SQL table = collection. SQL row = document. SQL column = field.
+
+1. CRUD
+-------
+db.students.insertOne({ name: "Sara", grade: 15, skills: ["js"] })
+db.students.find({ grade: { $gte: 12 } })
+db.students.updateOne({ name: "Sara" }, { $set: { grade: 16 } })
+db.students.deleteOne({ name: "Sara" })
+
+Without $set, updateOne gives an error. replaceOne replaces everything.
+
+2. Useful operators
+-------------------
+$gt $gte $lt $lte $ne $in       compare
+$and $or $not                   combine
+$set $inc $push $pull           update
+
+3. Index
+--------
+db.students.createIndex({ grade: 1 })      1 = ascending, -1 = descending
+db.students.find({ grade: 15 }).explain("executionStats")
+COLLSCAN = reads every document. IXSCAN = uses an index.
+An index makes reads faster and writes a little slower.
+
+4. Embed or reference?
+----------------------
+Embed:     data read together and small (address in a user).
+Reference: data that grows without limit or is shared (orders of a user).
+One document cannot be larger than 16 MB.
+
+SELF-TEST
+---------
+1. What does COLLSCAN tell you?
+2. Comments of a very popular post: embed or reference? Why?
+3. Difference between $set and $push?
