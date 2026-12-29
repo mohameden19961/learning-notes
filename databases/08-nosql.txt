@@ -1,0 +1,18 @@
+DATABASES: NOSQL
+================
+
+ 1. NoSQL means "not only SQL".
+ 2. Document (MongoDB): flexible objects.
+ 3. Key-value (Redis): very fast, simple access.
+ 4. Column family (Cassandra): many writes on many machines.
+ 5. Graph (Neo4j): relations between things.
+ 6. Choose the model from the questions you will ask.
+ 7. A flexible schema still needs rules.
+ 8. Sharding splits the data across servers.
+ 9. Replication copies the data for safety and reading.
+10. Many projects do very well with one relational database.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

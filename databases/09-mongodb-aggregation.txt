@@ -1,0 +1,18 @@
+DATABASES: MONGODB AGGREGATION
+==============================
+
+ 1. An aggregation is a pipeline: each stage feeds the next.
+ 2. $match filters; put it first to use an index.
+ 3. $group groups documents with an _id.
+ 4. { $group: { _id: "$city", total: { $sum: 1 } } } counts per city.
+ 5. $project chooses the fields.
+ 6. $sort orders and $limit cuts.
+ 7. $lookup joins another collection.
+ 8. $unwind creates one document per item of an array.
+ 9. If you use $lookup everywhere, review your model.
+10. MongoDB supports transactions on several documents with a replica set.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

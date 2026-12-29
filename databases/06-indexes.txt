@@ -1,0 +1,18 @@
+DATABASES: INDEXES
+==================
+
+ 1. An index works like the index of a book.
+ 2. It speeds up reads and slows down writes.
+ 3. The primary key is indexed automatically.
+ 4. Index columns used in WHERE, JOIN and ORDER BY.
+ 5. An index on (a, b) helps for a, or a and b, not for b alone.
+ 6. LIKE '%word' cannot use a normal index.
+ 7. A function on a column can prevent the use of its index.
+ 8. EXPLAIN shows how the query will run.
+ 9. An index on a column with few different values is often useless.
+10. Remove indexes that nobody uses.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

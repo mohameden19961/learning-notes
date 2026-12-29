@@ -1,0 +1,18 @@
+DATABASES: JOINS
+================
+
+ 1. INNER JOIN keeps only the rows with a match on both sides.
+ 2. LEFT JOIN keeps all the rows of the left table.
+ 3. Missing values of a LEFT JOIN are NULL.
+ 4. Rows without a match: LEFT JOIN ... WHERE right.id IS NULL.
+ 5. A condition on the right table in WHERE can cancel a LEFT JOIN.
+ 6. Put that condition in ON to keep the unmatched rows.
+ 7. Forgetting the join condition multiplies the rows.
+ 8. Use short aliases: students s JOIN grades g ON g.student_id = s.id
+ 9. A self join joins a table with itself, for example employee and manager.
+10. Index the foreign keys used in joins.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

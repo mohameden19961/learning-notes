@@ -1,0 +1,18 @@
+DATABASES: RELATIONAL MODEL
+===========================
+
+ 1. A table has rows (records) and columns (fields).
+ 2. A primary key identifies one row and is never null.
+ 3. A foreign key points to a key of another table.
+ 4. One to many: put the foreign key on the "many" side.
+ 5. Many to many: create a junction table.
+ 6. NOT NULL, UNIQUE and CHECK protect the quality of the data.
+ 7. NULL means unknown: test it with IS NULL, never with = NULL.
+ 8. Store money in DECIMAL, never in FLOAT.
+ 9. Store dates in a date type, not in text.
+10. Constraints in the database protect the data even if the code has a bug.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

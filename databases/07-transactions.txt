@@ -1,0 +1,18 @@
+DATABASES: TRANSACTIONS
+=======================
+
+ 1. A transaction groups operations: all or nothing.
+ 2. COMMIT saves; ROLLBACK cancels.
+ 3. Atomicity: everything succeeds or nothing does.
+ 4. Consistency: the rules stay true.
+ 5. Isolation: transactions do not disturb each other.
+ 6. Durability: after COMMIT, the data survives a crash.
+ 7. Example: a transfer removes and adds money in one transaction.
+ 8. Deadlock: two transactions wait for each other; one is cancelled.
+ 9. Keep transactions short.
+10. Lock the rows in the same order to avoid deadlocks.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

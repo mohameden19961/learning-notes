@@ -1,0 +1,18 @@
+DATABASES: SECURITY BACKUP
+==========================
+
+ 1. Always use parameterized queries.
+ 2. The application must not connect as root.
+ 3. Give each user only the rights needed.
+ 4. Do not expose the database port on the internet.
+ 5. Keep the password in an environment variable, not in Git.
+ 6. A backup that was never restored is not a real backup.
+ 7. Keep a copy in another place.
+ 8. Replication is not a backup: a deletion is copied too.
+ 9. Use migrations to change the schema, with a history.
+10. Before an UPDATE or DELETE, run a SELECT with the same WHERE.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

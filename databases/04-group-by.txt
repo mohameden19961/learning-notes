@@ -1,0 +1,18 @@
+DATABASES: GROUP BY
+===================
+
+ 1. COUNT, SUM, AVG, MIN and MAX work on a group of rows.
+ 2. COUNT(*) counts rows; COUNT(col) ignores NULL.
+ 3. GROUP BY makes one result row per group.
+ 4. Selected columns must be in GROUP BY or inside an aggregate.
+ 5. WHERE filters rows before grouping.
+ 6. HAVING filters the groups after grouping.
+ 7. AVG ignores NULL values.
+ 8. SUM of no rows is NULL: use COALESCE(SUM(x), 0).
+ 9. A window function computes without merging the rows.
+10. RANK() OVER (ORDER BY grade DESC) gives a ranking.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+DATABASES: SELECT
+=================
+
+ 1. SELECT chooses columns; WHERE filters rows.
+ 2. Avoid SELECT * in an application: name the columns.
+ 3. ORDER BY grade DESC sorts from high to low.
+ 4. Without ORDER BY, the order is not guaranteed.
+ 5. LIMIT 10 returns at most 10 rows (MySQL, PostgreSQL).
+ 6. LIKE 'A%' finds the values that start with A.
+ 7. BETWEEN includes both limits.
+ 8. IN (1, 2, 3) replaces several OR.
+ 9. DISTINCT removes duplicate rows.
+10. AND is evaluated before OR: use parentheses.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

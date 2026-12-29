@@ -1,0 +1,18 @@
+DATABASES: NORMALIZATION
+========================
+
+ 1. Normalization removes repeated data.
+ 2. 1NF: one value per cell, no lists.
+ 3. 2NF: every column depends on the whole key.
+ 4. 3NF: no column depends on another non-key column.
+ 5. Repeated data creates update errors.
+ 6. Example: store the department once and refer to it by id.
+ 7. Do not store what you can compute, unless speed requires it.
+ 8. Denormalization repeats data on purpose to read faster.
+ 9. Normalize first, denormalize only after measuring.
+10. Draw the entity diagram before creating the tables.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
