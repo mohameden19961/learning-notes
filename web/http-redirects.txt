@@ -1,0 +1,22 @@
+HTTP REDIRECTS
+==============
+
+Permanent: 301, 308
+Temporary: 302, 307
+
+307 and 308 keep the HTTP method (a POST stays a POST).
+301 and 302 may turn a POST into a GET.
+
+When a site moves to a new address
+----------------------------------
+1. Use a permanent redirect (301 or 308) from the old URL to the new one.
+2. Keep the old domain and the redirect for at least one year.
+3. Update the links on GitHub, LinkedIn and other profiles.
+4. Send the sitemap and request indexing in Google Search Console.
+
+Check a redirect
+----------------
+curl -I https://example.com
+Read the status code on the first line and the Location header.
+
+Google can take weeks to replace the old URL in its results.
