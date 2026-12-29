@@ -1,0 +1,40 @@
+PYTHON ITERATORS AND GENERATORS
+===============================
+
+Iterable = an object you can loop over (list, str, dict, file).
+Iterator = the object that gives the values one by one with next().
+
+1. What a for loop really does
+------------------------------
+it = iter([10, 20])
+print(next(it))                   # 10
+print(next(it))                   # 20
+next(it) again raises StopIteration: this is how "for" knows it must stop.
+
+2. Generator: the easy way to write an iterator
+-----------------------------------------------
+def countdown(n):
+    while n > 0:
+        yield n                   # gives a value, then pauses here
+        n -= 1
+
+print(list(countdown(3)))         # [3, 2, 1]
+
+return ends the function. yield pauses it and keeps its variables.
+
+3. Why it is useful: memory
+---------------------------
+squares_list = [x * x for x in range(1000000)]   # all values in memory
+squares_gen  = (x * x for x in range(1000000))   # one value at a time
+print(sum(squares_gen))           # 333332833333500000
+
+COMMON MISTAKES
+---------------
+- Looping twice over a generator: the second loop gives nothing.
+- Calling len() on a generator: it has no length.
+
+SELF-TEST
+---------
+1. Difference between an iterable and an iterator?
+2. Difference between return and yield?
+3. When is a list better than a generator?
