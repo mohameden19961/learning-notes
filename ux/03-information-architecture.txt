@@ -1,0 +1,18 @@
+UX: INFORMATION ARCHITECTURE
+============================
+
+ 1. Information architecture = how content is organized and named.
+ 2. Card sorting: users group the content, so you learn their categories.
+ 3. Tree testing: users look for something in the menu structure alone.
+ 4. Use the words of the users in the menus.
+ 5. A clear label is better than a clever one.
+ 6. A user must always know where they are.
+ 7. Breadcrumbs help in deep sites.
+ 8. Search does not replace a good navigation.
+ 9. Put the most used items first.
+10. Do not hide an essential action in a menu.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

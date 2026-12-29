@@ -1,0 +1,18 @@
+UX: VISUAL DESIGN
+=================
+
+ 1. Hierarchy tells the eye what to read first.
+ 2. Size, weight, color and space create hierarchy.
+ 3. White space groups and separates; it is not wasted.
+ 4. Align elements on a grid.
+ 5. Use a spacing scale, for example 4, 8, 16, 24, 32.
+ 6. Two font families are enough for most projects.
+ 7. Body text on the web: 16 px is a good start.
+ 8. Lines of about 45 to 75 characters are comfortable to read.
+ 9. Keep one accent color for the main actions.
+10. Check the design in gray: the hierarchy should still work.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

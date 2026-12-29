@@ -1,0 +1,18 @@
+UX: PROTOTYPES AND TESTS
+========================
+
+ 1. Wireframe = structure. Mockup = look. Prototype = interaction.
+ 2. Paper is the cheapest prototype.
+ 3. Low fidelity gets comments on the idea, not on the colors.
+ 4. Five users per round find many of the main problems.
+ 5. Give a task, not instructions: "Buy a ticket", not "Click here".
+ 6. Stay silent during the test and let the user think aloud.
+ 7. Measure success rate, time and errors.
+ 8. A heuristic evaluation is done by experts, without users.
+ 9. An A/B test says which version wins, not why.
+10. Fix the most serious problems first, then test again.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

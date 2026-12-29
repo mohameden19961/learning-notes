@@ -1,0 +1,18 @@
+UX: USER RESEARCH
+=================
+
+ 1. An interview explains why; analytics show what and how many.
+ 2. Ask about the past ("last time you..."), not about the future.
+ 3. Avoid leading questions such as "Is this page easy?".
+ 4. Watch what people do: it often differs from what they say.
+ 5. Qualitative = few people, deep. Quantitative = many people, numbers.
+ 6. A persona must come from research, not from imagination.
+ 7. An empathy map lists what the user says, thinks, does and feels.
+ 8. A journey map shows the steps, emotions and problems over time.
+ 9. A need is not a feature: "find my bus" is a need, "a map" is a feature.
+10. Look for patterns across people, not for one loud opinion.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

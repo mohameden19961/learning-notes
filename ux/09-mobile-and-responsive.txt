@@ -1,0 +1,18 @@
+UX: MOBILE AND RESPONSIVE
+=========================
+
+ 1. Mobile first: start with the smallest screen, then add.
+ 2. Make touch targets about 44 to 48 px.
+ 3. Leave space between two targets.
+ 4. Put frequent actions where the thumb reaches easily.
+ 5. There is no hover on a touch screen.
+ 6. A gesture is invisible: also offer a button.
+ 7. Ask for a permission when it is needed, not at launch.
+ 8. Choose breakpoints from the content, not from phone models.
+ 9. Test on a real phone, not only in the browser.
+10. Arabic interfaces are mirrored: use dir="rtl".
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

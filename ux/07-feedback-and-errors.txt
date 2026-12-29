@@ -1,0 +1,18 @@
+UX: FEEDBACK AND ERRORS
+=======================
+
+ 1. Every action needs a visible reaction.
+ 2. About 0.1 s feels instant.
+ 3. After about 1 s, the user notices the wait.
+ 4. After about 10 s, attention is lost: show the progress.
+ 5. A skeleton screen shows the structure while the data loads.
+ 6. An empty state should say what to do next.
+ 7. Undo is often better than "Are you sure?".
+ 8. Ask for confirmation only before serious or final actions.
+ 9. An error message says what happened and what to do.
+10. Never blame the user in a message.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

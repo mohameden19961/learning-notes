@@ -1,0 +1,18 @@
+UX: FORMS
+=========
+
+ 1. Ask only for what you need now.
+ 2. Every field needs a visible label; a placeholder is not a label.
+ 3. One column is easier to follow than two.
+ 4. Put the error next to the field and say how to fix it.
+ 5. Keep what the user typed after an error.
+ 6. Use the right keyboard on mobile: email, number, phone.
+ 7. Mark clearly which fields are optional or required.
+ 8. Name the button by its action: "Create account", not "Submit".
+ 9. Let the user show the password.
+10. Split a long form into steps and show the progress.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

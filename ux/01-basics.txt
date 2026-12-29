@@ -1,0 +1,18 @@
+UX: BASICS
+==========
+
+ 1. UX is the whole experience; UI is only the screens.
+ 2. Usability = effective, efficient and satisfying for a given user and task.
+ 3. You are not the user: test with real people.
+ 4. Start from the problem, not from the screen.
+ 5. A good interface needs few explanations.
+ 6. Useful comes before beautiful.
+ 7. Every screen should have one main goal.
+ 8. Design for the real context: phone, sun, slow network.
+ 9. Constraints help: they reduce the number of bad choices.
+10. Design is iterative: draw, test, fix, repeat.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

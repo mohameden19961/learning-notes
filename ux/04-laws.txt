@@ -1,0 +1,18 @@
+UX: LAWS
+========
+
+ 1. Fitts: big and close targets are faster to reach.
+ 2. Hick: more choices means more time to decide.
+ 3. Jakob: users expect your site to work like the others.
+ 4. Miller: group information in small blocks.
+ 5. Proximity: close elements look related.
+ 6. Similarity: elements that look the same seem to do the same thing.
+ 7. Von Restorff: the different element is remembered.
+ 8. Serial position: the first and last items are remembered best.
+ 9. Peak-end: people judge by the strongest moment and the end.
+10. Tesler: some complexity cannot be removed; the system should carry it.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
