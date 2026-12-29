@@ -1,0 +1,47 @@
+INDEXEDDB
+=========
+
+A database inside the browser. It stores objects and works offline.
+
+Database     = contains object stores, and has a version number.
+Object store = the place where records live (like a table).
+Index        = a second way to find records, by a field other than the key.
+Transaction  = every read or write happens inside one.
+
+1. Open and create
+------------------
+const req = indexedDB.open("notes-db", 1);
+req.onupgradeneeded = () => {
+  const store = req.result.createObjectStore("notes",
+    { keyPath: "id", autoIncrement: true });
+  store.createIndex("by_text", "text");
+};
+Stores and indexes can only be created in onupgradeneeded.
+To change the structure later, open with a higher version number.
+
+2. Write and read
+-----------------
+const db = req.result;            // inside req.onsuccess
+const tx = db.transaction("notes", "readwrite");
+tx.objectStore("notes").add({ text: "hello" });
+tx.oncomplete = () => console.log("saved");
+
+db.transaction("notes").objectStore("notes")
+  .index("by_text").get("hello").onsuccess = e =>
+    console.log(e.target.result);
+
+3. IndexedDB or localStorage?
+-----------------------------
+localStorage: small strings, synchronous (it blocks the page).
+IndexedDB:    objects and files, much more space, asynchronous.
+
+COMMON MISTAKES
+---------------
+- Awaiting a fetch in the middle of a transaction: it closes by itself.
+- Reading the result before onsuccess has fired.
+
+SELF-TEST
+---------
+1. Difference between an object store and an index?
+2. When does onupgradeneeded run?
+3. add() or put(): which one replaces an existing record?
