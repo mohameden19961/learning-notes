@@ -1,0 +1,18 @@
+WEB: FLEX GRID
+==============
+
+ 1. Flexbox works in one direction; Grid in rows and columns.
+ 2. justify-content aligns along the main axis.
+ 3. align-items aligns along the cross axis.
+ 4. gap adds space between items without margins.
+ 5. flex: 1 lets an item take the free space.
+ 6. flex-wrap: wrap lets the items go to the next line.
+ 7. grid-template-columns: 1fr 2fr makes the second column twice as wide.
+ 8. repeat(auto-fit, minmax(200px, 1fr)) gives a responsive grid.
+ 9. min-width: 0 fixes a flex child that overflows.
+10. display: grid; place-items: center; centers an element.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

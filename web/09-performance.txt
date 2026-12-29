@@ -1,0 +1,18 @@
+WEB: PERFORMANCE
+================
+
+ 1. Measure first with Lighthouse or the DevTools.
+ 2. LCP: time to show the main content; good under 2.5 s.
+ 3. INP: reaction to the user; good under 200 ms.
+ 4. CLS: visual stability; good under 0.1.
+ 5. Images are often the heaviest part: resize them, use WebP or AVIF.
+ 6. loading="lazy" is for images below the first screen only.
+ 7. Give images a size to avoid layout jumps.
+ 8. Split the JavaScript and load each page when needed.
+ 9. Debounce the search field to send fewer requests.
+10. A CDN serves files from a place close to the user.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

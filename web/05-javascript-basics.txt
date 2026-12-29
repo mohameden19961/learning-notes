@@ -1,0 +1,18 @@
+WEB: JAVASCRIPT BASICS
+======================
+
+ 1. Use const by default, let if the value changes, never var.
+ 2. === compares without converting the type.
+ 3. null = empty on purpose; undefined = no value given.
+ 4. NaN is not equal to itself: use Number.isNaN().
+ 5. a ?? b uses b only if a is null or undefined.
+ 6. user?.address?.city avoids an error if something is missing.
+ 7. `Hello ${name}` inserts a value in a text.
+ 8. An arrow function does not have its own this.
+ 9. const does not freeze an object: its fields can still change.
+10. const { name, age } = user; reads two fields at once.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

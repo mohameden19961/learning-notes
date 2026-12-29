@@ -1,0 +1,18 @@
+WEB: ARRAYS OBJECTS
+===================
+
+ 1. map() transforms each item and returns a new array.
+ 2. filter() keeps the items that pass a test.
+ 3. find() returns the first match or undefined.
+ 4. reduce() turns an array into one value.
+ 5. some() = at least one; every() = all.
+ 6. sort() changes the array and sorts as text by default.
+ 7. Sort numbers with nums.sort((a, b) => a - b).
+ 8. [...a, x] copies an array and adds an item.
+ 9. { ...user, age: 21 } copies an object and changes one field.
+10. The spread copy is shallow: nested objects are shared.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

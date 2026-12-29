@@ -1,0 +1,18 @@
+WEB: HTTP
+=========
+
+ 1. HTTP is a request followed by a response.
+ 2. A request has a method, a URL, headers and sometimes a body.
+ 3. 2xx = success, 3xx = redirect, 4xx = client error, 5xx = server error.
+ 4. 200 OK, 201 Created, 204 No Content.
+ 5. 400 bad request, 401 not logged in, 403 forbidden, 404 not found.
+ 6. HTTP is stateless: each request is independent.
+ 7. Cookies and tokens let the server recognize the user.
+ 8. HTTPS = HTTP inside TLS: encrypted and protected against changes.
+ 9. Content-Type says what the body is, for example application/json.
+10. Cache-Control tells the browser how long it can keep a file.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

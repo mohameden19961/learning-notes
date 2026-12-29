@@ -1,0 +1,18 @@
+WEB: CSS
+========
+
+ 1. Box model: content, padding, border, margin.
+ 2. box-sizing: border-box includes padding and border in the width.
+ 3. Specificity: id > class > tag.
+ 4. Avoid !important: fix the selector instead.
+ 5. rem depends on the root font size; em on the font size of the element.
+ 6. position: absolute refers to the nearest positioned ancestor.
+ 7. position: sticky needs a value such as top: 0.
+ 8. CSS variables: --main: blue; then color: var(--main).
+ 9. Vertical margins of neighbouring blocks can collapse.
+10. Logical properties such as margin-inline-start work in Arabic and French.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

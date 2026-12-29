@@ -1,0 +1,18 @@
+WEB: BROWSER STORAGE OFFLINE
+============================
+
+ 1. localStorage stays after closing the browser; sessionStorage does not.
+ 2. Both store only strings: use JSON.stringify and JSON.parse.
+ 3. Do not store secrets in localStorage: any script on the page can read it.
+ 4. Cookies are sent with each request to their site.
+ 5. IndexedDB is for objects, files and larger data.
+ 6. A service worker is a script between the page and the network.
+ 7. The Cache API stores responses for offline use.
+ 8. Cache first = fast; network first = fresh.
+ 9. A service worker needs HTTPS, except on localhost.
+10. A PWA needs a manifest to be installed.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

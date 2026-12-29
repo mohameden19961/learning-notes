@@ -1,0 +1,18 @@
+WEB: DOM EVENTS
+===============
+
+ 1. document.querySelector(".x") returns the first match or null.
+ 2. addEventListener("click", fn): pass fn, not fn().
+ 3. event.preventDefault() stops the default action.
+ 4. Events bubble from the element up to its parents.
+ 5. Delegation: one listener on the parent handles many children.
+ 6. event.target = the clicked element; currentTarget = the one listening.
+ 7. textContent is safe; innerHTML with user text is dangerous.
+ 8. classList.toggle("open") adds or removes a class.
+ 9. Load scripts with defer: they run after the HTML is parsed.
+10. Remove listeners and timers that are no longer needed.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

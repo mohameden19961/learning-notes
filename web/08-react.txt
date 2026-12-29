@@ -1,0 +1,18 @@
+WEB: REACT
+==========
+
+ 1. A component is a function that returns the interface.
+ 2. Props come from the parent and are read-only.
+ 3. State is the memory of a component: useState.
+ 4. Never change state directly: use the setter with a new value.
+ 5. setCount(c => c + 1) is safe when the new value depends on the old one.
+ 6. Lists need a stable key; avoid the index if the order can change.
+ 7. useEffect connects to something outside React.
+ 8. Do not use an effect for a value you can compute during render.
+ 9. Return a cleanup function to stop timers and subscriptions.
+10. Hooks go at the top level of the component, never in an if.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

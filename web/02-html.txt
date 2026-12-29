@@ -1,0 +1,18 @@
+WEB: HTML
+=========
+
+ 1. HTML gives the meaning, CSS the look, JavaScript the behaviour.
+ 2. Use header, nav, main, article and footer rather than div everywhere.
+ 3. Use one h1 per page and keep the heading order.
+ 4. button does an action; a goes to another page.
+ 5. Every input needs a label linked with for and id.
+ 6. Give images an alt, a width and a height.
+ 7. Without type, a button inside a form submits it.
+ 8. Validation in HTML helps the user but does not protect the server.
+ 9. Add lang="fr" or lang="ar" on the html tag.
+10. Add the viewport meta tag, or phones show a tiny page.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
