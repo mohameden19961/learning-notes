@@ -1,0 +1,18 @@
+BIG DATA: YARN
+==============
+
+ 1. YARN separates resource management from computation.
+ 2. The ResourceManager shares the resources of the cluster.
+ 3. A NodeManager runs on each machine.
+ 4. A container is a quantity of memory and CPU.
+ 5. The ApplicationMaster manages one application.
+ 6. Several engines can share one cluster.
+ 7. FIFO runs jobs in order of arrival.
+ 8. Capacity Scheduler reserves a part for each queue.
+ 9. Fair Scheduler tries to share equally.
+10. A job that waits a long time often lacks resources.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

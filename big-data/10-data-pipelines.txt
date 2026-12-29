@@ -1,0 +1,18 @@
+BIG DATA: DATA PIPELINES
+========================
+
+ 1. ETL transforms before loading; ELT transforms after.
+ 2. A data warehouse stores clean and structured data.
+ 3. A data lake stores raw data in all formats.
+ 4. Keep the raw data: you can start again.
+ 5. A pipeline must be able to run twice without duplicates.
+ 6. Check the data: missing, duplicate, impossible values.
+ 7. Partition the files by date for time queries.
+ 8. Airflow plans and orders the tasks.
+ 9. Monitor the delay, the volume and the errors.
+10. Document where each column comes from.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

@@ -1,0 +1,18 @@
+BIG DATA: MAPREDUCE
+===================
+
+ 1. Map transforms each record into key-value pairs.
+ 2. Shuffle groups the values by key.
+ 3. Reduce combines the values of a key.
+ 4. Mappers work in parallel, close to the data.
+ 5. The shuffle is expensive: it uses the network.
+ 6. A combiner reduces the data before the shuffle.
+ 7. Use a combiner only if the operation allows it, such as a sum.
+ 8. An average cannot be combined directly: send sum and count.
+ 9. Intermediate results are written to disk.
+10. A failed task is started again on another machine.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

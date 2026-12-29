@@ -1,0 +1,18 @@
+BIG DATA: SPARK PERFORMANCE
+===========================
+
+ 1. Narrow transformation: no exchange between machines (map, filter).
+ 2. Wide transformation: shuffle (groupBy, join).
+ 3. Filter early and select only the useful columns.
+ 4. Broadcast the small table in a join.
+ 5. Too few partitions: little parallelism.
+ 6. Too many partitions: too much management.
+ 7. Skew: one key has much more data than the others.
+ 8. reduceByKey is better than groupByKey for a sum.
+ 9. Parquet reads only the columns needed.
+10. Look at the Spark UI before optimizing.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

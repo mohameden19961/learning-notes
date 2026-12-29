@@ -1,0 +1,18 @@
+BIG DATA: HDFS
+==============
+
+ 1. HDFS is made for large files read many times.
+ 2. Files are cut into blocks, 128 MB by default.
+ 3. Each block has 3 copies by default.
+ 4. The NameNode keeps the metadata.
+ 5. The DataNodes keep the blocks and send heartbeats.
+ 6. Many small files overload the NameNode.
+ 7. A file is written once; you can append, not edit in the middle.
+ 8. hdfs dfs -ls /data lists a folder.
+ 9. hdfs dfs -put file /data sends a file.
+10. The Secondary NameNode is not a replacement for the NameNode.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

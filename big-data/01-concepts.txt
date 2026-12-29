@@ -1,0 +1,18 @@
+BIG DATA: CONCEPTS
+==================
+
+ 1. Volume, Velocity and Variety are the classic 3V.
+ 2. Veracity and Value are often added.
+ 3. Structured: tables. Semi-structured: JSON. Unstructured: images, text.
+ 4. Vertical scaling = a bigger machine.
+ 5. Horizontal scaling = more machines.
+ 6. Moving the code to the data is cheaper than moving the data.
+ 7. With many machines, failures are normal.
+ 8. Partitioning divides; replication copies.
+ 9. Batch processes blocks; streaming processes a continuous flow.
+10. Do not use a cluster if one machine is enough.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

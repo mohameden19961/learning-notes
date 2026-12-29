@@ -1,0 +1,18 @@
+BIG DATA: ELK
+=============
+
+ 1. Elasticsearch stores and searches.
+ 2. Logstash collects and transforms.
+ 3. Kibana displays.
+ 4. Beats are light agents that send data.
+ 5. An index contains JSON documents.
+ 6. A shard is a part of an index; a replica is its copy.
+ 7. text is analyzed for search; keyword is for exact values.
+ 8. match searches text; term searches an exact value.
+ 9. Do not use term on a text field.
+10. Define the mapping before loading a lot of data.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

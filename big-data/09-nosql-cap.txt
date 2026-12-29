@@ -1,0 +1,18 @@
+BIG DATA: NOSQL CAP
+===================
+
+ 1. CAP: consistency, availability, partition tolerance.
+ 2. Network failures happen, so P is not optional.
+ 3. CP refuses to answer rather than give a wrong value.
+ 4. AP answers, maybe with old data.
+ 5. Eventual consistency: the copies become equal after some time.
+ 6. A bank balance needs strong consistency.
+ 7. A number of likes can be a little late.
+ 8. Quorum: read + write > number of copies gives overlap.
+ 9. A good partition key spreads the data evenly.
+10. BASE is often opposed to ACID.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.

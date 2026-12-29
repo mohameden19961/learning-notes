@@ -1,0 +1,18 @@
+BIG DATA: KAFKA
+===============
+
+ 1. A topic is a named stream of messages.
+ 2. A topic is divided into partitions.
+ 3. The offset is the position of a message in a partition.
+ 4. Messages stay for a time, even after being read.
+ 5. Messages with the same key go to the same partition.
+ 6. In a group, one partition is read by one consumer at most.
+ 7. Consumers beyond the number of partitions stay idle.
+ 8. Lag = messages not yet processed.
+ 9. At least once: a message can arrive twice.
+10. Make the processing idempotent to accept duplicates.
+
+SELF-TEST
+---------
+1. Explain three of these notes without looking.
+2. Give a real example of one note from a project of yours.
